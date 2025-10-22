@@ -18,6 +18,9 @@ import Hero from './Components/Hero'
 import Footer from './Components/Footer'
 import Header from './Components/Header'
 import Clients from './Components/Clients'
+import Login from './Components/Login'
+import Signup from './Components/Signup'
+
 
 function App() {
   return (
@@ -26,6 +29,8 @@ function App() {
       <Hero />
       <Clients/>
       <Footer />
+      <Login />
+      <Signup />
     </>
   )
 }
